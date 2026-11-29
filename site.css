@@ -1,0 +1,9 @@
+/* The page behind the app, before it starts (no white flash in dark mode). */
+html, body { background: #F2F3F5; overscroll-behavior: none; -webkit-text-size-adjust: 100%; }
+@media (prefers-color-scheme: dark) { html, body { background: #1B1D20; } }
+/* Keyboard: always visible where you are. */
+:focus-visible { outline: 2px solid #2563EB; outline-offset: 2px; border-radius: 6px; }
+textarea:focus-visible, input:focus-visible { outline: none; }
+/* Touch: no grey flash, no text selection on buttons. */
+[role='button'], [role='tab'], [role='checkbox'] { -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; user-select: none; }
+:root { color-scheme: light dark; }
